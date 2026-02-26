@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Library System",
+  "description": "A comprehensive school library management system with student/teacher tracking, automated grade promotion, and real-time overdue notifications.",
+  "requestFramePermissions": []
+}
